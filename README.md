@@ -1,3 +1,2 @@
 # aulaCanva
-
-https://github.com/GustavoSobrinho16/aulaCanva
+https://gustavosobrinho16.github.io/aulaCanva/
